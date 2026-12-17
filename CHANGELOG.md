@@ -15,6 +15,14 @@ Group bullets under the categories that apply: Added, Changed, Deprecated, Remov
 
 Use one heading per change: `## YYYY-MM-DD — title`. Under it, keep only the subsections that have items. End with a Why line.
 
+## 2026-12-07 — Patch slides DOMPurify
+
+### Security
+
+- `slides/`: the npm override for `dompurify` moves from 3.4.18 to 3.5.1. Mermaid still requests `^3.4.17` and Monaco still requests `3.4.15`, and neither current parent release depends on 3.5.x, so the override is what the lockfile installs. The slides lockfile resolves a single copy, 3.5.1.
+
+**Why:** Dependabot alert #57 (GHSA-hrxw-jjj6-2g2j) flags DOMPurify below 3.5.0. 3.5.1 is the current release that includes that fix.
+
 ## 2026-11-24 - Changelog house style
 
 ### Changed
