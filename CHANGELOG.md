@@ -15,6 +15,14 @@ Group bullets under the categories that apply: Added, Changed, Deprecated, Remov
 
 Use one heading per change: `## YYYY-MM-DD — title`. Under it, keep only the subsections that have items. End with a Why line.
 
+## 2026-12-21 — Patch slides semver
+
+### Security
+
+- `slides/`: the npm override for `@nuxt/kit`'s `semver` is 7.8.6. `@nuxt/kit` still requests `^7.8.5`, which the lockfile had resolved to 7.8.5, so the override is what the lockfile installs. The 7.x copy is 7.8.6. The hoisted copy, used by Babel, is 6.3.2. `npm audit` in `slides/` reports 0 vulnerabilities.
+
+**Why:** Dependabot alert #58 (GHSA-rfgr-cjwv-66j6 / CVE-2026-137201) flags `semver` `>= 7.0.0, < 7.8.6`. 7.8.6 is the fixed release. 6.3.2 is outside that range.
+
 ## 2026-12-07 — Patch slides DOMPurify
 
 ### Security
