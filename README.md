@@ -98,7 +98,7 @@ npm run build               # www → dist/
 npm run preview
 ```
 
-`just serve` and `just build` run the presence-site scripts. Node 22 or newer matches CI.
+`just serve` and `just build` run the presence-site scripts. Node 22 or newer matches CI. `slides/package.json` `overrides` pin transitive `dompurify`, `image-size`, and `@nuxt/kit`'s `semver`.
 
 ## Deploy
 

@@ -34,6 +34,8 @@ npm run export:slides:pdf        # Playwright Chromium (devDependency in slides/
 npm run export:slides:pptx       # screenshot PPTX, not editable Office layouts
 ```
 
+`slides/package.json` `overrides` pin transitive packages the parents have not bumped: `dompurify` 3.5.1, `image-size` 2.0.3, and `@nuxt/kit`'s `semver` 7.8.6. The hoisted `semver` copy, used by Babel, is 6.3.2.
+
 Slidev extras on the same origin:
 
 | Path | |
