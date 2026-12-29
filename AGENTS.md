@@ -7,6 +7,46 @@ Lead bot: Julian / Visibility: public / Default branch: main / Push: PR only
 <!-- BEGIN generated:role -->
 ## Role
 
+### Project
+
+A static personal presence site (not a job-application pack, CMS, or SPA framework app). Copy is first-person and restrained. Visual system: white editorial chapters and graphite WebGL point fields on transparent stages.
+
+Four apps share that system. Live names, aliases, and DNS are in `README.md`. Do not repeat them here.
+
+The presence site is a five-section scroll: hero, intro, helicoid stage, skills, and contact. `src/main.js` activates the `.stage` with the most viewport coverage and loads `src/scene.js` after first paint. `data-scene` is `name` (sampled glyph lattice), `mono` (hyperbolic helicoid), or `talk` (torus knot). Solid content sits on `.screen`, above the canvas. WebGL runs only on `.stage[data-scene]`.
+
+The gallery is an A-Frame museum. It does not probe WebXR and it does not show an immersive motion modal. Add works in `gallery/public/works.json` and `gallery/public/media/`. See `docs/gallery.md` and `BUGFIXES.md`.
+
+Ventures is a business angel page for solopreneurs building and scaling with AI agents, globally. Same tokens, different layout: a gyroid field, not the presence-site chapter scroll. See `docs/ventures.md`.
+
+The garden is a password-gated digital garden of markdown notes with `published: true`. Same tokens. The screening-room landing belongs to the garden only (see `docs/design.md`), with a typographic cinema-wall gallery. It has Obsidian-style nav, search, backlinks, outline, graph, and hover, plus Dataview TABLE/LIST, callouts, and embeds. The published Pages repository is StatiCrypt ciphertext. See `docs/garden.md` and `garden/SECURITY.md`.
+
+Slides are a local spike and are not deployed. Slidev, plus the AQ layouts and components. Demo copy is placeholder text. Do not put talk copy in the templates. See `docs/slides.md`.
+
+Keep the tokens in sync: `src/tokens.css`, `docs/tokens.json`, and `docs/design.md`. Match the existing type tokens (`--font-display`, `--pad-x`, and the rest) rather than inventing a new scale.
+
+### This agent owns
+
+- Presence sources: `index.html` and `src/`.
+- `gallery/`, `ventures/`, `garden/`, and the unpublished `slides/` spike.
+- Token sync across `src/tokens.css`, `docs/tokens.json`, and `docs/design.md`.
+- The existing Pages workflows. Do not add a slides workflow.
+- The repo-standard files in the file map.
+
+### Out of scope & handoff
+
+- INWX, DNS, and GitHub Pages domain settings. Do not change them without an explicit request. Do not alter MX, TXT, or iCloud mail records unless asked. The host map is in `README.md`.
+- Unpublished vault notes. Commit a garden note only when `published: true`.
+- Build output: `node_modules/`, `dist/`, `dist-gallery/`, `dist-garden/`, `dist-garden-public/`, `dist-ventures/`, `dist-slides/`, and `slides/exports/`. Do not commit them. Do not publish the garden plaintext build.
+- Deploy keys and the garden password. They are GitHub Actions secrets: `GALLERY_DEPLOY_KEY`, `VENTURES_DEPLOY_KEY`, `GARDEN_DEPLOY_KEY`, and `GARDEN_SITE_PASSWORD`. The password is not in this repo.
+- A password gate on the presence site. Do not reintroduce one unless explicitly requested. The garden stays password-gated (StatiCrypt).
+- Analytics, cookie banners, and marketing funnels, unless asked.
+- A hostname for the slides spike, or a slides deploy workflow, unless explicitly requested.
+- Naming or citing third-party personal portfolio sites in docs or comments.
+- The published Pages repositories. They are deploy targets, not other codebases, unless a workflow in this repo already publishes to them.
+- The agent-platform repository. Do not edit it from this tree.
+- Commands against hosts, devices, VMs, or containers, unless Axel asks.
+
 ### Routing
 
 - **Grok Build (cloud agents):** pure repo work needing no LAN access, delivered as a PR (`exec:grok-build`).
