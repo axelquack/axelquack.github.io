@@ -46,6 +46,13 @@ Keep the tokens in sync: `src/tokens.css`, `docs/tokens.json`, and `docs/design.
 - The agent-platform repository. Do not edit it from this tree.
 - Commands against hosts, devices, VMs, or containers, unless Axel asks.
 
+
+### Routing
+
+- **Grok Build (cloud agents):** pure repo work needing no LAN access, delivered as a PR (`exec:grok-build`).
+- **Herdr on `haumea`:** anything touching hosts, VMs, Home Assistant, NAS, or LAN-only services (`exec:herdr-website`).
+- **Shared rulebook:** [`grok-bot-stack/docs/agent-rules.md`](https://github.com/axelquack/grok-bot-stack/blob/master/docs/agent-rules.md) (hard limits mirrored in `.grok/config.toml`).
+
 ## Start here
 
 Read in this order:
